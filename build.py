@@ -19,7 +19,7 @@ OUT_DIR = Path("dist")
 FEEDS = [
     # Frontier Risk & World-Modeling
     {"name": "AI Futures Project", "category": "Frontier Risk", "url": "https://blog.aifutures.org/feed"},
-    {"name": "Clear-Eyed AI", "category": "Frontier Risk", "url": "https://stevenadler.substack.com/feed"},
+    {"name": "Clear-Eyed AI", "category": "Frontier Risk", "url": "https://www.clear-eyed.ai/feed"},
     {"name": "Planned Obsolescence", "category": "Frontier Risk", "url": "https://www.planned-obsolescence.org/feed"},
     {"name": "ForeWord (Forethought)", "category": "Frontier Risk", "url": "https://newsletter.forethought.org/feed"},
     # Technical Alignment, Control & Evals
