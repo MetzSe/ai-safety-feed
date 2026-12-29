@@ -24,11 +24,15 @@ FEEDS = [
     {"name": "ForeWord (Forethought)", "category": "Frontier Risk", "url": "https://newsletter.forethought.org/feed"},
     # Technical Alignment, Control & Evals
     {"name": "Redwood Research", "category": "Technical Alignment", "url": "https://blog.redwoodresearch.org/feed"},
-    {"name": "Musings on the Alignment Problem", "category": "Technical Alignment", "url": "https://aligned.substack.com/feed"},
+    {"name": "METR", "category": "Technical Alignment", "url": "https://metr.org/feed.xml"},
     # Compute, Verification & Geopolitics
     {"name": "SemiAnalysis", "category": "Compute & Geopolitics", "url": "https://newsletter.semianalysis.com/feed"},
     # Forecasting & Political Economy
     {"name": "Obsolete", "category": "Forecasting & Economy", "url": "https://www.obsolete.pub/feed"},
+    # News & Roundups
+    {"name": "Zvi (Don't Worry About the Vase)", "category": "News & Roundups", "url": "https://thezvi.wordpress.com/feed/"},
+    {"name": "Transformer", "category": "News & Roundups", "url": "https://www.transformernews.ai/feed"},
+    {"name": "AI Safety Newsletter", "category": "News & Roundups", "url": "https://newsletter.safe.ai/feed"},
 ]
 
 
