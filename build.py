@@ -26,7 +26,6 @@ FEEDS = [
     {"name": "Redwood Research", "category": "Technical Alignment", "url": "https://blog.redwoodresearch.org/feed"},
     {"name": "Musings on the Alignment Problem", "category": "Technical Alignment", "url": "https://aligned.substack.com/feed"},
     # Compute, Verification & Geopolitics
-    {"name": "ChinaTalk", "category": "Compute & Geopolitics", "url": "https://www.chinatalk.media/feed"},
     {"name": "SemiAnalysis", "category": "Compute & Geopolitics", "url": "https://newsletter.semianalysis.com/feed"},
     # Forecasting & Political Economy
     {"name": "Obsolete", "category": "Forecasting & Economy", "url": "https://www.obsolete.pub/feed"},
